@@ -134,7 +134,8 @@ export class Renderer {
       const age = (now - b.t) / TRAIL_SECONDS;       // 0 perto, 1 longe
       const fade = Math.max(0, 1 - age);
       const width = 3 + fade * 7;
-      const color = RIBBON[Math.floor(b.t * 4) % RIBBON.length];
+      const ri = ((Math.floor(b.t * 4) % RIBBON.length) + RIBBON.length) % RIBBON.length;
+      const color = RIBBON[ri];
       this.trailG.moveTo(ax, a.y).lineTo(bx, b.y).stroke({ width, color, alpha: 0.25 + fade * 0.6, cap: "round", join: "round" });
     }
 
