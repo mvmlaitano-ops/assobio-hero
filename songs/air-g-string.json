@@ -1,0 +1,160 @@
+{
+  "schema": "assobio-hero/beatmap@1",
+  "meta": {
+    "id": "air-g-string",
+    "title": "Ária na Corda Sol",
+    "artist": "J. S. Bach",
+    "charter": "gerador-assobio",
+    "difficulty": "medium",
+    "category": "Clássicas"
+  },
+  "audio": {
+    "bpm": 72,
+    "offsetMs": 0,
+    "referenceA4": 440
+  },
+  "settings": {
+    "baseOctaveMidi": 69,
+    "allowOctaveAgnostic": true
+  },
+  "notes": [
+    {
+      "beat": 0,
+      "dur": 3,
+      "midi": 74,
+      "type": "sustain"
+    },
+    {
+      "beat": 3,
+      "dur": 2,
+      "midi": 73,
+      "type": "sustain"
+    },
+    {
+      "beat": 5,
+      "dur": 1,
+      "midi": 74
+    },
+    {
+      "beat": 6,
+      "dur": 1,
+      "midi": 76
+    },
+    {
+      "beat": 7,
+      "dur": 1,
+      "midi": 78
+    },
+    {
+      "beat": 8,
+      "dur": 1,
+      "midi": 74
+    },
+    {
+      "beat": 9,
+      "dur": 1,
+      "midi": 79
+    },
+    {
+      "beat": 10,
+      "dur": 1,
+      "midi": 78
+    },
+    {
+      "beat": 11,
+      "dur": 1,
+      "midi": 76
+    },
+    {
+      "beat": 12,
+      "dur": 2,
+      "midi": 74,
+      "type": "sustain"
+    },
+    {
+      "beat": 14,
+      "dur": 1,
+      "midi": 73
+    },
+    {
+      "beat": 15,
+      "dur": 1,
+      "midi": 71
+    },
+    {
+      "beat": 16,
+      "dur": 1,
+      "midi": 69
+    },
+    {
+      "beat": 17,
+      "dur": 1,
+      "midi": 71
+    },
+    {
+      "beat": 18,
+      "dur": 1,
+      "midi": 73
+    },
+    {
+      "beat": 19,
+      "dur": 1,
+      "midi": 74
+    },
+    {
+      "beat": 20,
+      "dur": 1,
+      "midi": 76
+    },
+    {
+      "beat": 21,
+      "dur": 1,
+      "midi": 73
+    },
+    {
+      "beat": 22,
+      "dur": 2,
+      "midi": 69,
+      "type": "sustain"
+    },
+    {
+      "beat": 24,
+      "dur": 3,
+      "midi": 74,
+      "type": "sustain"
+    },
+    {
+      "beat": 27,
+      "dur": 2,
+      "midi": 78,
+      "type": "sustain"
+    },
+    {
+      "beat": 29,
+      "dur": 1,
+      "midi": 81
+    },
+    {
+      "beat": 30,
+      "dur": 1,
+      "midi": 79
+    },
+    {
+      "beat": 31,
+      "dur": 1,
+      "midi": 78
+    },
+    {
+      "beat": 32,
+      "dur": 2,
+      "midi": 76,
+      "type": "sustain"
+    }
+  ],
+  "sections": [
+    {
+      "beat": 0,
+      "name": "Melodia"
+    }
+  ]
+}

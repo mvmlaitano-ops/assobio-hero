@@ -1,0 +1,171 @@
+{
+  "schema": "assobio-hero/beatmap@1",
+  "meta": {
+    "id": "liberty-bell",
+    "title": "Marcha Liberty Bell",
+    "artist": "J. P. Sousa",
+    "charter": "gerador-assobio",
+    "difficulty": "easy",
+    "category": "As melhores para assobiar"
+  },
+  "audio": {
+    "bpm": 116,
+    "offsetMs": 0,
+    "referenceA4": 440
+  },
+  "settings": {
+    "baseOctaveMidi": 72,
+    "allowOctaveAgnostic": true
+  },
+  "notes": [
+    {
+      "beat": 0,
+      "dur": 1,
+      "midi": 79
+    },
+    {
+      "beat": 1,
+      "dur": 1,
+      "midi": 84
+    },
+    {
+      "beat": 2,
+      "dur": 1,
+      "midi": 84
+    },
+    {
+      "beat": 3,
+      "dur": 1,
+      "midi": 83
+    },
+    {
+      "beat": 4,
+      "dur": 1,
+      "midi": 81
+    },
+    {
+      "beat": 5,
+      "dur": 1,
+      "midi": 79
+    },
+    {
+      "beat": 6,
+      "dur": 1,
+      "midi": 81
+    },
+    {
+      "beat": 7,
+      "dur": 1,
+      "midi": 83
+    },
+    {
+      "beat": 8,
+      "dur": 2,
+      "midi": 84,
+      "type": "sustain"
+    },
+    {
+      "beat": 10,
+      "dur": 1,
+      "midi": 79
+    },
+    {
+      "beat": 11,
+      "dur": 1,
+      "midi": 86
+    },
+    {
+      "beat": 12,
+      "dur": 1,
+      "midi": 86
+    },
+    {
+      "beat": 13,
+      "dur": 1,
+      "midi": 84
+    },
+    {
+      "beat": 14,
+      "dur": 1,
+      "midi": 83
+    },
+    {
+      "beat": 15,
+      "dur": 1,
+      "midi": 81
+    },
+    {
+      "beat": 16,
+      "dur": 1,
+      "midi": 83
+    },
+    {
+      "beat": 17,
+      "dur": 1,
+      "midi": 84
+    },
+    {
+      "beat": 18,
+      "dur": 2,
+      "midi": 86,
+      "type": "sustain"
+    },
+    {
+      "beat": 20,
+      "dur": 1,
+      "midi": 88
+    },
+    {
+      "beat": 21,
+      "dur": 1,
+      "midi": 86
+    },
+    {
+      "beat": 22,
+      "dur": 1,
+      "midi": 84
+    },
+    {
+      "beat": 23,
+      "dur": 1,
+      "midi": 83
+    },
+    {
+      "beat": 24,
+      "dur": 1,
+      "midi": 81
+    },
+    {
+      "beat": 25,
+      "dur": 1,
+      "midi": 79
+    },
+    {
+      "beat": 26,
+      "dur": 1,
+      "midi": 77
+    },
+    {
+      "beat": 27,
+      "dur": 1,
+      "midi": 76
+    },
+    {
+      "beat": 28,
+      "dur": 1,
+      "midi": 74
+    },
+    {
+      "beat": 29,
+      "dur": 2,
+      "midi": 72,
+      "type": "sustain"
+    }
+  ],
+  "sections": [
+    {
+      "beat": 0,
+      "name": "Melodia"
+    }
+  ]
+}

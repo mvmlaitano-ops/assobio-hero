@@ -1,0 +1,131 @@
+{
+  "schema": "assobio-hero/beatmap@1",
+  "meta": {
+    "id": "beethoven-5",
+    "title": "Sinfonia Nº 5 (Destino)",
+    "artist": "L. v. Beethoven",
+    "charter": "gerador-assobio",
+    "difficulty": "easy",
+    "category": "Clássicas"
+  },
+  "audio": {
+    "bpm": 108,
+    "offsetMs": 0,
+    "referenceA4": 440
+  },
+  "settings": {
+    "baseOctaveMidi": 74,
+    "allowOctaveAgnostic": true
+  },
+  "notes": [
+    {
+      "beat": 0,
+      "dur": 1,
+      "midi": 79
+    },
+    {
+      "beat": 1,
+      "dur": 1,
+      "midi": 79
+    },
+    {
+      "beat": 2,
+      "dur": 1,
+      "midi": 79
+    },
+    {
+      "beat": 3,
+      "dur": 3,
+      "midi": 75,
+      "type": "sustain"
+    },
+    {
+      "beat": 6,
+      "dur": 1,
+      "midi": 77
+    },
+    {
+      "beat": 7,
+      "dur": 1,
+      "midi": 77
+    },
+    {
+      "beat": 8,
+      "dur": 1,
+      "midi": 77
+    },
+    {
+      "beat": 9,
+      "dur": 3,
+      "midi": 74,
+      "type": "sustain"
+    },
+    {
+      "beat": 12,
+      "dur": 1,
+      "midi": 79
+    },
+    {
+      "beat": 13,
+      "dur": 1,
+      "midi": 79
+    },
+    {
+      "beat": 14,
+      "dur": 1,
+      "midi": 79
+    },
+    {
+      "beat": 15,
+      "dur": 1,
+      "midi": 75
+    },
+    {
+      "beat": 16,
+      "dur": 1,
+      "midi": 80
+    },
+    {
+      "beat": 17,
+      "dur": 1,
+      "midi": 80
+    },
+    {
+      "beat": 18,
+      "dur": 1,
+      "midi": 80
+    },
+    {
+      "beat": 19,
+      "dur": 1,
+      "midi": 79
+    },
+    {
+      "beat": 20,
+      "dur": 1,
+      "midi": 79
+    },
+    {
+      "beat": 21,
+      "dur": 1,
+      "midi": 79
+    },
+    {
+      "beat": 22,
+      "dur": 1,
+      "midi": 79
+    },
+    {
+      "beat": 23,
+      "dur": 3,
+      "midi": 75,
+      "type": "sustain"
+    }
+  ],
+  "sections": [
+    {
+      "beat": 0,
+      "name": "Melodia"
+    }
+  ]
+}

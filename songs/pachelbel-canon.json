@@ -1,0 +1,160 @@
+{
+  "schema": "assobio-hero/beatmap@1",
+  "meta": {
+    "id": "pachelbel-canon",
+    "title": "Canon em Ré",
+    "artist": "J. Pachelbel",
+    "charter": "gerador-assobio",
+    "difficulty": "medium",
+    "category": "Clássicas"
+  },
+  "audio": {
+    "bpm": 96,
+    "offsetMs": 0,
+    "referenceA4": 440
+  },
+  "settings": {
+    "baseOctaveMidi": 64,
+    "allowOctaveAgnostic": true
+  },
+  "notes": [
+    {
+      "beat": 0,
+      "dur": 1,
+      "midi": 78
+    },
+    {
+      "beat": 1,
+      "dur": 1,
+      "midi": 76
+    },
+    {
+      "beat": 2,
+      "dur": 1,
+      "midi": 74
+    },
+    {
+      "beat": 3,
+      "dur": 1,
+      "midi": 73
+    },
+    {
+      "beat": 4,
+      "dur": 1,
+      "midi": 71
+    },
+    {
+      "beat": 5,
+      "dur": 1,
+      "midi": 69
+    },
+    {
+      "beat": 6,
+      "dur": 1,
+      "midi": 71
+    },
+    {
+      "beat": 7,
+      "dur": 1,
+      "midi": 73
+    },
+    {
+      "beat": 8,
+      "dur": 1,
+      "midi": 74
+    },
+    {
+      "beat": 9,
+      "dur": 1,
+      "midi": 73
+    },
+    {
+      "beat": 10,
+      "dur": 1,
+      "midi": 71
+    },
+    {
+      "beat": 11,
+      "dur": 1,
+      "midi": 69
+    },
+    {
+      "beat": 12,
+      "dur": 1,
+      "midi": 67
+    },
+    {
+      "beat": 13,
+      "dur": 1,
+      "midi": 66
+    },
+    {
+      "beat": 14,
+      "dur": 1,
+      "midi": 67
+    },
+    {
+      "beat": 15,
+      "dur": 1,
+      "midi": 64
+    },
+    {
+      "beat": 16,
+      "dur": 1,
+      "midi": 78
+    },
+    {
+      "beat": 17,
+      "dur": 1,
+      "midi": 76
+    },
+    {
+      "beat": 18,
+      "dur": 1,
+      "midi": 74
+    },
+    {
+      "beat": 19,
+      "dur": 1,
+      "midi": 73
+    },
+    {
+      "beat": 20,
+      "dur": 1,
+      "midi": 71
+    },
+    {
+      "beat": 21,
+      "dur": 1,
+      "midi": 69
+    },
+    {
+      "beat": 22,
+      "dur": 1,
+      "midi": 71
+    },
+    {
+      "beat": 23,
+      "dur": 1,
+      "midi": 73
+    },
+    {
+      "beat": 24,
+      "dur": 2,
+      "midi": 74,
+      "type": "sustain"
+    },
+    {
+      "beat": 26,
+      "dur": 2,
+      "midi": 69,
+      "type": "sustain"
+    }
+  ],
+  "sections": [
+    {
+      "beat": 0,
+      "name": "Melodia"
+    }
+  ]
+}

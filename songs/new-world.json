@@ -1,0 +1,161 @@
+{
+  "schema": "assobio-hero/beatmap@1",
+  "meta": {
+    "id": "new-world",
+    "title": "Sinfonia do Novo Mundo (Largo)",
+    "artist": "A. Dvořák",
+    "charter": "gerador-assobio",
+    "difficulty": "easy",
+    "category": "Clássicas"
+  },
+  "audio": {
+    "bpm": 80,
+    "offsetMs": 0,
+    "referenceA4": 440
+  },
+  "settings": {
+    "baseOctaveMidi": 72,
+    "allowOctaveAgnostic": true
+  },
+  "notes": [
+    {
+      "beat": 0,
+      "dur": 1,
+      "midi": 76
+    },
+    {
+      "beat": 1,
+      "dur": 1,
+      "midi": 79
+    },
+    {
+      "beat": 2,
+      "dur": 1,
+      "midi": 79
+    },
+    {
+      "beat": 3,
+      "dur": 1,
+      "midi": 76
+    },
+    {
+      "beat": 4,
+      "dur": 1,
+      "midi": 74
+    },
+    {
+      "beat": 5,
+      "dur": 1,
+      "midi": 72
+    },
+    {
+      "beat": 6,
+      "dur": 1,
+      "midi": 74
+    },
+    {
+      "beat": 7,
+      "dur": 1,
+      "midi": 76
+    },
+    {
+      "beat": 8,
+      "dur": 1,
+      "midi": 79
+    },
+    {
+      "beat": 9,
+      "dur": 3,
+      "midi": 76,
+      "type": "sustain"
+    },
+    {
+      "beat": 12,
+      "dur": 1,
+      "midi": 76
+    },
+    {
+      "beat": 13,
+      "dur": 1,
+      "midi": 79
+    },
+    {
+      "beat": 14,
+      "dur": 1,
+      "midi": 79
+    },
+    {
+      "beat": 15,
+      "dur": 1,
+      "midi": 81
+    },
+    {
+      "beat": 16,
+      "dur": 3,
+      "midi": 79,
+      "type": "sustain"
+    },
+    {
+      "beat": 19,
+      "dur": 1,
+      "midi": 76
+    },
+    {
+      "beat": 20,
+      "dur": 1,
+      "midi": 79
+    },
+    {
+      "beat": 21,
+      "dur": 1,
+      "midi": 79
+    },
+    {
+      "beat": 22,
+      "dur": 1,
+      "midi": 76
+    },
+    {
+      "beat": 23,
+      "dur": 1,
+      "midi": 74
+    },
+    {
+      "beat": 24,
+      "dur": 1,
+      "midi": 72
+    },
+    {
+      "beat": 25,
+      "dur": 1,
+      "midi": 74
+    },
+    {
+      "beat": 26,
+      "dur": 1,
+      "midi": 76
+    },
+    {
+      "beat": 27,
+      "dur": 1,
+      "midi": 74
+    },
+    {
+      "beat": 28,
+      "dur": 1,
+      "midi": 72
+    },
+    {
+      "beat": 29,
+      "dur": 3,
+      "midi": 74,
+      "type": "sustain"
+    }
+  ],
+  "sections": [
+    {
+      "beat": 0,
+      "name": "Melodia"
+    }
+  ]
+}
