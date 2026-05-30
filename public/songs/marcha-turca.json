@@ -1,0 +1,146 @@
+{
+  "schema": "assobio-hero/beatmap@1",
+  "meta": {
+    "id": "marcha-turca",
+    "title": "Marcha Turca",
+    "artist": "W. A. Mozart",
+    "charter": "gerador-assobio",
+    "difficulty": "hard",
+    "category": "Clássicas"
+  },
+  "audio": {
+    "bpm": 132,
+    "offsetMs": 0,
+    "referenceA4": 440
+  },
+  "settings": {
+    "baseOctaveMidi": 80,
+    "allowOctaveAgnostic": true
+  },
+  "notes": [
+    {
+      "beat": 0,
+      "dur": 1,
+      "midi": 83
+    },
+    {
+      "beat": 1,
+      "dur": 1,
+      "midi": 81
+    },
+    {
+      "beat": 2,
+      "dur": 1,
+      "midi": 80
+    },
+    {
+      "beat": 3,
+      "dur": 1,
+      "midi": 81
+    },
+    {
+      "beat": 4,
+      "dur": 2,
+      "midi": 84,
+      "type": "sustain"
+    },
+    {
+      "beat": 6,
+      "dur": 1,
+      "midi": 86
+    },
+    {
+      "beat": 7,
+      "dur": 1,
+      "midi": 84
+    },
+    {
+      "beat": 8,
+      "dur": 1,
+      "midi": 83
+    },
+    {
+      "beat": 9,
+      "dur": 1,
+      "midi": 84
+    },
+    {
+      "beat": 10,
+      "dur": 2,
+      "midi": 88,
+      "type": "sustain"
+    },
+    {
+      "beat": 12,
+      "dur": 1,
+      "midi": 89
+    },
+    {
+      "beat": 13,
+      "dur": 1,
+      "midi": 88
+    },
+    {
+      "beat": 14,
+      "dur": 1,
+      "midi": 87
+    },
+    {
+      "beat": 15,
+      "dur": 1,
+      "midi": 88
+    },
+    {
+      "beat": 16,
+      "dur": 1,
+      "midi": 95
+    },
+    {
+      "beat": 17,
+      "dur": 1,
+      "midi": 93
+    },
+    {
+      "beat": 18,
+      "dur": 1,
+      "midi": 92
+    },
+    {
+      "beat": 19,
+      "dur": 1,
+      "midi": 93
+    },
+    {
+      "beat": 20,
+      "dur": 1,
+      "midi": 95
+    },
+    {
+      "beat": 21,
+      "dur": 1,
+      "midi": 93
+    },
+    {
+      "beat": 22,
+      "dur": 1,
+      "midi": 92
+    },
+    {
+      "beat": 23,
+      "dur": 1,
+      "midi": 93
+    },
+    {
+      "beat": 24,
+      "dur": 2,
+      "midi": 96,
+      "type": "sustain"
+    }
+  ],
+  "sections": [
+    {
+      "beat": 0,
+      "name": "Melodia"
+    }
+  ]
+}

@@ -1,0 +1,405 @@
+{
+  "schema": "assobio-hero/catalog@1",
+  "songs": [
+    {
+      "id": "ode-to-joy",
+      "title": "Ode à Alegria",
+      "artist": "L. v. Beethoven",
+      "difficulty": "easy",
+      "category": "Clássicas",
+      "bpm": 116,
+      "notes": 30,
+      "durationSec": 17
+    },
+    {
+      "id": "fur-elise",
+      "title": "Für Elise",
+      "artist": "L. v. Beethoven",
+      "difficulty": "hard",
+      "category": "Clássicas",
+      "bpm": 80,
+      "notes": 27,
+      "durationSec": 23
+    },
+    {
+      "id": "eine-kleine",
+      "title": "Eine kleine Nachtmusik",
+      "artist": "W. A. Mozart",
+      "difficulty": "medium",
+      "category": "Clássicas",
+      "bpm": 132,
+      "notes": 29,
+      "durationSec": 14
+    },
+    {
+      "id": "beethoven-5",
+      "title": "Sinfonia Nº 5 (Destino)",
+      "artist": "L. v. Beethoven",
+      "difficulty": "easy",
+      "category": "Clássicas",
+      "bpm": 108,
+      "notes": 20,
+      "durationSec": 14
+    },
+    {
+      "id": "pachelbel-canon",
+      "title": "Canon em Ré",
+      "artist": "J. Pachelbel",
+      "difficulty": "medium",
+      "category": "Clássicas",
+      "bpm": 96,
+      "notes": 26,
+      "durationSec": 18
+    },
+    {
+      "id": "vivaldi-spring",
+      "title": "Primavera (As Quatro Estações)",
+      "artist": "A. Vivaldi",
+      "difficulty": "medium",
+      "category": "Clássicas",
+      "bpm": 120,
+      "notes": 24,
+      "durationSec": 14
+    },
+    {
+      "id": "new-world",
+      "title": "Sinfonia do Novo Mundo (Largo)",
+      "artist": "A. Dvořák",
+      "difficulty": "easy",
+      "category": "Clássicas",
+      "bpm": 80,
+      "notes": 26,
+      "durationSec": 24
+    },
+    {
+      "id": "william-tell",
+      "title": "Abertura Guilherme Tell",
+      "artist": "G. Rossini",
+      "difficulty": "hard",
+      "category": "Clássicas",
+      "bpm": 150,
+      "notes": 31,
+      "durationSec": 13
+    },
+    {
+      "id": "toreador",
+      "title": "Marcha do Toreador (Carmen)",
+      "artist": "G. Bizet",
+      "difficulty": "medium",
+      "category": "Clássicas",
+      "bpm": 116,
+      "notes": 29,
+      "durationSec": 17
+    },
+    {
+      "id": "habanera",
+      "title": "Habanera (Carmen)",
+      "artist": "G. Bizet",
+      "difficulty": "hard",
+      "category": "Clássicas",
+      "bpm": 100,
+      "notes": 29,
+      "durationSec": 19
+    },
+    {
+      "id": "blue-danube",
+      "title": "Danúbio Azul",
+      "artist": "J. Strauss II",
+      "difficulty": "medium",
+      "category": "Clássicas",
+      "bpm": 130,
+      "notes": 23,
+      "durationSec": 16
+    },
+    {
+      "id": "surprise-symphony",
+      "title": "Sinfonia da Surpresa",
+      "artist": "J. Haydn",
+      "difficulty": "easy",
+      "category": "Clássicas",
+      "bpm": 110,
+      "notes": 26,
+      "durationSec": 17
+    },
+    {
+      "id": "trumpet-voluntary",
+      "title": "Trumpet Voluntary",
+      "artist": "J. Clarke",
+      "difficulty": "medium",
+      "category": "Clássicas",
+      "bpm": 100,
+      "notes": 26,
+      "durationSec": 17
+    },
+    {
+      "id": "wedding-march",
+      "title": "Marcha Nupcial",
+      "artist": "F. Mendelssohn",
+      "difficulty": "medium",
+      "category": "Clássicas",
+      "bpm": 116,
+      "notes": 18,
+      "durationSec": 13
+    },
+    {
+      "id": "bridal-chorus",
+      "title": "Coro Nupcial (Lohengrin)",
+      "artist": "R. Wagner",
+      "difficulty": "easy",
+      "category": "Clássicas",
+      "bpm": 96,
+      "notes": 29,
+      "durationSec": 23
+    },
+    {
+      "id": "pomp-circumstance",
+      "title": "Pompa e Circunstância",
+      "artist": "E. Elgar",
+      "difficulty": "medium",
+      "category": "Clássicas",
+      "bpm": 88,
+      "notes": 26,
+      "durationSec": 23
+    },
+    {
+      "id": "morning-mood",
+      "title": "Manhã (Peer Gynt)",
+      "artist": "E. Grieg",
+      "difficulty": "medium",
+      "category": "Clássicas",
+      "bpm": 96,
+      "notes": 26,
+      "durationSec": 18
+    },
+    {
+      "id": "hall-mountain-king",
+      "title": "Na Caverna do Rei da Montanha",
+      "artist": "E. Grieg",
+      "difficulty": "hard",
+      "category": "Clássicas",
+      "bpm": 138,
+      "notes": 25,
+      "durationSec": 13
+    },
+    {
+      "id": "brahms-hungarian",
+      "title": "Dança Húngara Nº 5",
+      "artist": "J. Brahms",
+      "difficulty": "hard",
+      "category": "Clássicas",
+      "bpm": 130,
+      "notes": 27,
+      "durationSec": 14
+    },
+    {
+      "id": "minuet-g",
+      "title": "Minueto em Sol",
+      "artist": "C. Petzold",
+      "difficulty": "medium",
+      "category": "Clássicas",
+      "bpm": 116,
+      "notes": 32,
+      "durationSec": 17
+    },
+    {
+      "id": "jesu-joy",
+      "title": "Jesu, Alegria dos Homens",
+      "artist": "J. S. Bach",
+      "difficulty": "medium",
+      "category": "Clássicas",
+      "bpm": 100,
+      "notes": 32,
+      "durationSec": 20
+    },
+    {
+      "id": "the-entertainer",
+      "title": "The Entertainer",
+      "artist": "S. Joplin",
+      "difficulty": "hard",
+      "category": "Clássicas",
+      "bpm": 100,
+      "notes": 26,
+      "durationSec": 22
+    },
+    {
+      "id": "clair-de-lune",
+      "title": "Clair de Lune",
+      "artist": "C. Debussy",
+      "difficulty": "hard",
+      "category": "Clássicas",
+      "bpm": 76,
+      "notes": 23,
+      "durationSec": 25
+    },
+    {
+      "id": "marcha-turca",
+      "title": "Marcha Turca",
+      "artist": "W. A. Mozart",
+      "difficulty": "hard",
+      "category": "Clássicas",
+      "bpm": 132,
+      "notes": 23,
+      "durationSec": 12
+    },
+    {
+      "id": "swan-lake",
+      "title": "Lago dos Cisnes",
+      "artist": "P. Tchaikovsky",
+      "difficulty": "medium",
+      "category": "Clássicas",
+      "bpm": 92,
+      "notes": 27,
+      "durationSec": 21
+    },
+    {
+      "id": "air-g-string",
+      "title": "Ária na Corda Sol",
+      "artist": "J. S. Bach",
+      "difficulty": "medium",
+      "category": "Clássicas",
+      "bpm": 72,
+      "notes": 25,
+      "durationSec": 28
+    },
+    {
+      "id": "barber-seville",
+      "title": "O Barbeiro de Sevilha",
+      "artist": "G. Rossini",
+      "difficulty": "hard",
+      "category": "Clássicas",
+      "bpm": 132,
+      "notes": 27,
+      "durationSec": 13
+    },
+    {
+      "id": "mozart-sonata",
+      "title": "Sonata Fácil (K.545)",
+      "artist": "W. A. Mozart",
+      "difficulty": "medium",
+      "category": "Clássicas",
+      "bpm": 120,
+      "notes": 27,
+      "durationSec": 15
+    },
+    {
+      "id": "colonel-bogey",
+      "title": "Marcha Coronel Bogey",
+      "artist": "K. Alford",
+      "difficulty": "medium",
+      "category": "As melhores para assobiar",
+      "bpm": 112,
+      "notes": 22,
+      "durationSec": 15
+    },
+    {
+      "id": "can-can",
+      "title": "Can-Can (Orfeu no Inferno)",
+      "artist": "J. Offenbach",
+      "difficulty": "hard",
+      "category": "As melhores para assobiar",
+      "bpm": 140,
+      "notes": 26,
+      "durationSec": 12
+    },
+    {
+      "id": "liberty-bell",
+      "title": "Marcha Liberty Bell",
+      "artist": "J. P. Sousa",
+      "difficulty": "easy",
+      "category": "As melhores para assobiar",
+      "bpm": 116,
+      "notes": 28,
+      "durationSec": 16
+    },
+    {
+      "id": "stars-stripes",
+      "title": "Stars and Stripes Forever",
+      "artist": "J. P. Sousa",
+      "difficulty": "medium",
+      "category": "As melhores para assobiar",
+      "bpm": 120,
+      "notes": 28,
+      "durationSec": 17
+    },
+    {
+      "id": "radetzky",
+      "title": "Marcha Radetzky",
+      "artist": "J. Strauss I",
+      "difficulty": "easy",
+      "category": "As melhores para assobiar",
+      "bpm": 124,
+      "notes": 26,
+      "durationSec": 14
+    },
+    {
+      "id": "funiculi",
+      "title": "Funiculì, Funiculà",
+      "artist": "L. Denza",
+      "difficulty": "medium",
+      "category": "As melhores para assobiar",
+      "bpm": 132,
+      "notes": 29,
+      "durationSec": 15
+    },
+    {
+      "id": "brindisi",
+      "title": "Libiamo (La Traviata)",
+      "artist": "G. Verdi",
+      "difficulty": "medium",
+      "category": "As melhores para assobiar",
+      "bpm": 120,
+      "notes": 32,
+      "durationSec": 18
+    },
+    {
+      "id": "la-donna-mobile",
+      "title": "La donna è mobile (Rigoletto)",
+      "artist": "G. Verdi",
+      "difficulty": "medium",
+      "category": "As melhores para assobiar",
+      "bpm": 120,
+      "notes": 27,
+      "durationSec": 15
+    },
+    {
+      "id": "marche-militaire",
+      "title": "Marcha Militar",
+      "artist": "F. Schubert",
+      "difficulty": "easy",
+      "category": "As melhores para assobiar",
+      "bpm": 120,
+      "notes": 25,
+      "durationSec": 14
+    },
+    {
+      "id": "bumblebee",
+      "title": "O Voo do Besouro",
+      "artist": "N. Rimsky-Korsakov",
+      "difficulty": "hard",
+      "category": "As melhores para assobiar",
+      "bpm": 150,
+      "notes": 26,
+      "durationSec": 10
+    },
+    {
+      "id": "brahms-lullaby",
+      "title": "Canção de Ninar (Brahms)",
+      "artist": "J. Brahms",
+      "difficulty": "easy",
+      "category": "As melhores para assobiar",
+      "bpm": 96,
+      "notes": 32,
+      "durationSec": 24
+    },
+    {
+      "id": "anvil-chorus",
+      "title": "Coro da Bigorna (Il Trovatore)",
+      "artist": "G. Verdi",
+      "difficulty": "medium",
+      "category": "As melhores para assobiar",
+      "bpm": 120,
+      "notes": 28,
+      "durationSec": 16
+    }
+  ]
+}

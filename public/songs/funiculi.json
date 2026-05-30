@@ -1,0 +1,176 @@
+{
+  "schema": "assobio-hero/beatmap@1",
+  "meta": {
+    "id": "funiculi",
+    "title": "Funiculì, Funiculà",
+    "artist": "L. Denza",
+    "charter": "gerador-assobio",
+    "difficulty": "medium",
+    "category": "As melhores para assobiar"
+  },
+  "audio": {
+    "bpm": 132,
+    "offsetMs": 0,
+    "referenceA4": 440
+  },
+  "settings": {
+    "baseOctaveMidi": 76,
+    "allowOctaveAgnostic": true
+  },
+  "notes": [
+    {
+      "beat": 0,
+      "dur": 1,
+      "midi": 79
+    },
+    {
+      "beat": 1,
+      "dur": 1,
+      "midi": 79
+    },
+    {
+      "beat": 2,
+      "dur": 1,
+      "midi": 81
+    },
+    {
+      "beat": 3,
+      "dur": 1,
+      "midi": 83
+    },
+    {
+      "beat": 4,
+      "dur": 1,
+      "midi": 84
+    },
+    {
+      "beat": 5,
+      "dur": 1,
+      "midi": 83
+    },
+    {
+      "beat": 6,
+      "dur": 1,
+      "midi": 81
+    },
+    {
+      "beat": 7,
+      "dur": 1,
+      "midi": 79
+    },
+    {
+      "beat": 8,
+      "dur": 2,
+      "midi": 76,
+      "type": "sustain"
+    },
+    {
+      "beat": 10,
+      "dur": 1,
+      "midi": 79
+    },
+    {
+      "beat": 11,
+      "dur": 1,
+      "midi": 79
+    },
+    {
+      "beat": 12,
+      "dur": 1,
+      "midi": 81
+    },
+    {
+      "beat": 13,
+      "dur": 1,
+      "midi": 83
+    },
+    {
+      "beat": 14,
+      "dur": 1,
+      "midi": 84
+    },
+    {
+      "beat": 15,
+      "dur": 1,
+      "midi": 83
+    },
+    {
+      "beat": 16,
+      "dur": 1,
+      "midi": 81
+    },
+    {
+      "beat": 17,
+      "dur": 1,
+      "midi": 79
+    },
+    {
+      "beat": 18,
+      "dur": 2,
+      "midi": 76,
+      "type": "sustain"
+    },
+    {
+      "beat": 20,
+      "dur": 1,
+      "midi": 84
+    },
+    {
+      "beat": 21,
+      "dur": 1,
+      "midi": 84
+    },
+    {
+      "beat": 22,
+      "dur": 1,
+      "midi": 83
+    },
+    {
+      "beat": 23,
+      "dur": 1,
+      "midi": 81
+    },
+    {
+      "beat": 24,
+      "dur": 1,
+      "midi": 83
+    },
+    {
+      "beat": 25,
+      "dur": 1,
+      "midi": 84
+    },
+    {
+      "beat": 26,
+      "dur": 1,
+      "midi": 86
+    },
+    {
+      "beat": 27,
+      "dur": 1,
+      "midi": 79
+    },
+    {
+      "beat": 28,
+      "dur": 1,
+      "midi": 81
+    },
+    {
+      "beat": 29,
+      "dur": 1,
+      "midi": 83
+    },
+    {
+      "beat": 30,
+      "dur": 2,
+      "midi": 84,
+      "type": "sustain"
+    }
+  ],
+  "sections": [
+    {
+      "beat": 0,
+      "name": "Melodia"
+    }
+  ]
+}

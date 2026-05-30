@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#fbf3e0" />
+    <title>Assobio Hero</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700;12..96,800&family=Space+Mono:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- atmosfera: recortes de papel + grão risograph -->
+    <div class="bg-decor" aria-hidden="true">
+      <span class="blob blob-coral"></span>
+      <span class="blob blob-teal"></span>
+      <span class="blob blob-marigold"></span>
+    </div>
+    <div class="grain" aria-hidden="true"></div>
+
+    <main id="app">
+      <!-- ====================== TELA: BOAS-VINDAS / AFINAR ====================== -->
+      <section id="screen-onboarding" class="screen onboarding">
+        <header class="onb-head">
+          <div class="onb-progress"><span id="onb-progress-fill" class="onb-progress-fill"></span></div>
+          <button id="onb-skip" class="onb-skip">pular</button>
+        </header>
+
+        <div class="onb-stage">
+          <!-- passo 0: boas-vindas -->
+          <div class="onb-step" data-step="0">
+            <div class="wordmark">
+              <span class="wm-line">ASSO</span><span class="wm-line wm-accent">BIO</span>
+            </div>
+            <p class="onb-tagline">assobie para acertar as notas que descem pela tela</p>
+            <ul class="onb-features">
+              <li><span class="onb-feat-ico">🎯</span><span>Mire na altura certa e mantenha o tom</span></li>
+              <li><span class="onb-feat-ico">🔥</span><span>Encadeie acertos e multiplique seus pontos</span></li>
+              <li><span class="onb-feat-ico">🎵</span><span>Dezenas de melodias pra treinar o ouvido</span></li>
+            </ul>
+          </div>
+
+          <!-- passo 1: microfone -->
+          <div class="onb-step hidden" data-step="1">
+            <div class="onb-icon">🎤</div>
+            <h2 class="onb-title">Liberar o microfone</h2>
+            <p class="onb-text">Precisamos ouvir o seu assobio. Nada é gravado nem enviado — tudo acontece no seu aparelho.</p>
+            <p id="onb-perm-status" class="onb-perm" data-state="idle">toque em continuar para liberar</p>
+          </div>
+
+          <!-- passo 2: teste de assobio (afinador) -->
+          <div class="onb-step hidden" data-step="2">
+            <h2 class="onb-title">Teste seu assobio</h2>
+            <div id="note" class="note" data-state="silent">—</div>
+
+            <div class="tuner">
+              <div class="tuner-track">
+                <span class="tick center"></span>
+                <span id="needle" class="needle" data-tune="off"></span>
+              </div>
+              <div class="tuner-labels"><span>grave</span><span>afinado</span><span>agudo</span></div>
+            </div>
+
+            <div class="grid">
+              <div class="cell"><span class="label">tom</span><span id="hz" class="value">—</span></div>
+              <div class="cell"><span class="label">afinação</span><span id="cents" class="value">—</span></div>
+            </div>
+
+            <div class="meter">
+              <span class="label">sinal</span>
+              <div class="bar-bg"><div id="clarity-bar" class="bar clarity"></div></div>
+            </div>
+            <div class="meter">
+              <span class="label">volume</span>
+              <div class="bar-bg"><div id="rms-bar" class="bar rms"></div></div>
+            </div>
+            <p id="status" class="status">Assobie um tom contínuo e veja a agulha reagir.</p>
+          </div>
+        </div>
+
+        <footer class="onb-foot">
+          <div class="onb-dots" id="onb-dots">
+            <span class="dot active"></span><span class="dot"></span><span class="dot"></span>
+          </div>
+          <button id="onb-cta" class="btn primary">Vamos lá</button>
+        </footer>
+      </section>
+
+      <!-- ============================ TELA: MÚSICAS ============================ -->
+      <section id="screen-songs" class="screen songs hidden">
+        <header class="masthead songs-mast">
+          <div class="wordmark sm">
+            <span class="wm-line">ASSO</span><span class="wm-line wm-accent">BIO</span>
+          </div>
+          <button id="songs-tune" class="link-btn">afinar</button>
+        </header>
+
+        <div class="song-search">
+          <span class="search-ico" aria-hidden="true">⌕</span>
+          <input id="song-search" type="search" placeholder="buscar música ou artista" autocomplete="off" />
+        </div>
+
+        <div class="chip-row" id="filter-chips" role="tablist">
+          <button class="chip active" data-diff="all">Todas</button>
+          <button class="chip" data-diff="easy">Fácil</button>
+          <button class="chip" data-diff="medium">Médio</button>
+          <button class="chip" data-diff="hard">Difícil</button>
+        </div>
+
+        <div id="song-list" class="song-list"></div>
+        <p id="song-empty" class="song-empty hidden">nenhuma música encontrada 🔍</p>
+      </section>
+
+      <!-- ============================= TELA: JOGO ============================= -->
+      <section id="screen-game" class="screen game hidden">
+        <div class="game-topbar">
+          <button id="game-back" class="icon-btn" aria-label="Voltar">←</button>
+          <span id="game-songname" class="game-songname">—</span>
+          <button id="game-pause" class="icon-btn" aria-label="Pausar" disabled>❚❚</button>
+        </div>
+
+        <div class="stage-wrap">
+          <div id="stage" class="stage"></div>
+
+          <div class="hud" aria-hidden="true">
+            <div class="hud-top">
+              <div id="hud-combo" class="hud-combo"></div>
+              <div class="hud-score">
+                <span class="hud-label">pontos</span>
+                <span id="hud-score" class="hud-score-val">0</span>
+              </div>
+              <div class="hud-acc">
+                <span class="hud-label">afinação</span>
+                <span id="hud-acc" class="hud-acc-val">100%</span>
+              </div>
+            </div>
+            <div id="hud-judge" class="hud-judge"></div>
+            <div class="hud-bottom">
+              <div id="mic-meter" class="mic-meter"></div>
+            </div>
+            <div class="hud-progress"><div id="hud-progress-bar"></div></div>
+          </div>
+
+          <!-- véu de início (gesto p/ liberar mic) -->
+          <div id="game-ready" class="game-ready">
+            <p class="card-kicker">tudo pronto?</p>
+            <label class="guide-toggle">
+              <input id="guide" type="checkbox" checked />
+              <span>Ouvir a melodia primeiro</span>
+            </label>
+            <button id="game-start" class="btn primary">Começar</button>
+          </div>
+
+          <!-- folha de pausa -->
+          <div id="pause-sheet" class="pause-sheet hidden">
+            <div class="pause-card">
+              <p class="card-kicker">pausado</p>
+              <button id="pause-resume" class="btn primary">Continuar</button>
+              <button id="pause-quit" class="btn ghost">Sair da música</button>
+            </div>
+          </div>
+        </div>
+
+        <p id="game-status" class="status">Ouça a melodia e assobie junto.</p>
+      </section>
+
+      <!-- =========================== TELA: RESULTADO =========================== -->
+      <section id="screen-results" class="screen results hidden">
+        <div class="result-grade-wrap">
+          <div id="result-grade" class="result-grade" data-grade="S">S</div>
+          <p id="result-song" class="result-song">—</p>
+        </div>
+
+        <div class="card result-card">
+          <p class="card-kicker">pontos</p>
+          <p id="result-score" class="result-score">0</p>
+          <p id="result-acc" class="result-acc">0% afinado</p>
+
+          <div class="judge-bar" aria-hidden="true">
+            <span id="jb-perfect" class="jb jb-perfect"></span>
+            <span id="jb-good" class="jb jb-good"></span>
+            <span id="jb-miss" class="jb jb-miss"></span>
+          </div>
+          <div class="judge-legend">
+            <span><i class="lg lg-perfect"></i>perfeito</span>
+            <span><i class="lg lg-good"></i>bom</span>
+            <span><i class="lg lg-miss"></i>errou</span>
+          </div>
+
+          <div class="result-stats">
+            <div class="rs"><span id="result-combo">0</span><label>maior sequência</label></div>
+            <div class="rs"><span id="result-perfect">0</span><label>perfeito</label></div>
+            <div class="rs"><span id="result-good">0</span><label>bom</label></div>
+            <div class="rs"><span id="result-miss">0</span><label>errou</label></div>
+          </div>
+          <p id="result-best" class="result-best"></p>
+        </div>
+
+        <div class="buttons">
+          <button id="result-home" class="btn ghost">Voltar</button>
+          <button id="result-replay" class="btn primary">Jogar de novo</button>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

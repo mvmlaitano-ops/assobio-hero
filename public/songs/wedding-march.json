@@ -1,0 +1,124 @@
+{
+  "schema": "assobio-hero/beatmap@1",
+  "meta": {
+    "id": "wedding-march",
+    "title": "Marcha Nupcial",
+    "artist": "F. Mendelssohn",
+    "charter": "gerador-assobio",
+    "difficulty": "medium",
+    "category": "Clássicas"
+  },
+  "audio": {
+    "bpm": 116,
+    "offsetMs": 0,
+    "referenceA4": 440
+  },
+  "settings": {
+    "baseOctaveMidi": 72,
+    "allowOctaveAgnostic": true
+  },
+  "notes": [
+    {
+      "beat": 0,
+      "dur": 1,
+      "midi": 72
+    },
+    {
+      "beat": 1,
+      "dur": 1.5,
+      "midi": 79
+    },
+    {
+      "beat": 2.5,
+      "dur": 0.5,
+      "midi": 79
+    },
+    {
+      "beat": 3,
+      "dur": 2,
+      "midi": 84,
+      "type": "sustain"
+    },
+    {
+      "beat": 5,
+      "dur": 2,
+      "midi": 79,
+      "type": "sustain"
+    },
+    {
+      "beat": 7,
+      "dur": 1,
+      "midi": 76
+    },
+    {
+      "beat": 8,
+      "dur": 1,
+      "midi": 79
+    },
+    {
+      "beat": 9,
+      "dur": 1,
+      "midi": 84
+    },
+    {
+      "beat": 10,
+      "dur": 1,
+      "midi": 79
+    },
+    {
+      "beat": 11,
+      "dur": 1,
+      "midi": 76
+    },
+    {
+      "beat": 12,
+      "dur": 1,
+      "midi": 72
+    },
+    {
+      "beat": 13,
+      "dur": 1,
+      "midi": 76
+    },
+    {
+      "beat": 14,
+      "dur": 2,
+      "midi": 74,
+      "type": "sustain"
+    },
+    {
+      "beat": 16,
+      "dur": 1.5,
+      "midi": 72
+    },
+    {
+      "beat": 17.5,
+      "dur": 0.5,
+      "midi": 74
+    },
+    {
+      "beat": 18,
+      "dur": 2,
+      "midi": 72,
+      "type": "sustain"
+    },
+    {
+      "beat": 20,
+      "dur": 2,
+      "midi": 79,
+      "type": "sustain"
+    },
+    {
+      "beat": 22,
+      "dur": 3,
+      "midi": 84,
+      "type": "sustain"
+    }
+  ],
+  "sections": [
+    {
+      "beat": 0,
+      "name": "Melodia"
+    }
+  ]
+}

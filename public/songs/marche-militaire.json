@@ -1,0 +1,155 @@
+{
+  "schema": "assobio-hero/beatmap@1",
+  "meta": {
+    "id": "marche-militaire",
+    "title": "Marcha Militar",
+    "artist": "F. Schubert",
+    "charter": "gerador-assobio",
+    "difficulty": "easy",
+    "category": "As melhores para assobiar"
+  },
+  "audio": {
+    "bpm": 120,
+    "offsetMs": 0,
+    "referenceA4": 440
+  },
+  "settings": {
+    "baseOctaveMidi": 74,
+    "allowOctaveAgnostic": true
+  },
+  "notes": [
+    {
+      "beat": 0,
+      "dur": 1,
+      "midi": 79
+    },
+    {
+      "beat": 1,
+      "dur": 1,
+      "midi": 79
+    },
+    {
+      "beat": 2,
+      "dur": 1.5,
+      "midi": 79
+    },
+    {
+      "beat": 3.5,
+      "dur": 0.5,
+      "midi": 81
+    },
+    {
+      "beat": 4,
+      "dur": 1,
+      "midi": 79
+    },
+    {
+      "beat": 5,
+      "dur": 1,
+      "midi": 78
+    },
+    {
+      "beat": 6,
+      "dur": 1,
+      "midi": 79
+    },
+    {
+      "beat": 7,
+      "dur": 1,
+      "midi": 74
+    },
+    {
+      "beat": 8,
+      "dur": 1,
+      "midi": 79
+    },
+    {
+      "beat": 9,
+      "dur": 1,
+      "midi": 79
+    },
+    {
+      "beat": 10,
+      "dur": 1,
+      "midi": 79
+    },
+    {
+      "beat": 11,
+      "dur": 1,
+      "midi": 81
+    },
+    {
+      "beat": 12,
+      "dur": 2,
+      "midi": 83,
+      "type": "sustain"
+    },
+    {
+      "beat": 14,
+      "dur": 1,
+      "midi": 81
+    },
+    {
+      "beat": 15,
+      "dur": 1,
+      "midi": 81
+    },
+    {
+      "beat": 16,
+      "dur": 1,
+      "midi": 81
+    },
+    {
+      "beat": 17,
+      "dur": 1,
+      "midi": 83
+    },
+    {
+      "beat": 18,
+      "dur": 1,
+      "midi": 84
+    },
+    {
+      "beat": 19,
+      "dur": 1,
+      "midi": 83
+    },
+    {
+      "beat": 20,
+      "dur": 1,
+      "midi": 81
+    },
+    {
+      "beat": 21,
+      "dur": 1,
+      "midi": 79
+    },
+    {
+      "beat": 22,
+      "dur": 1,
+      "midi": 78
+    },
+    {
+      "beat": 23,
+      "dur": 1,
+      "midi": 79
+    },
+    {
+      "beat": 24,
+      "dur": 1,
+      "midi": 81
+    },
+    {
+      "beat": 25,
+      "dur": 2,
+      "midi": 74,
+      "type": "sustain"
+    }
+  ],
+  "sections": [
+    {
+      "beat": 0,
+      "name": "Melodia"
+    }
+  ]
+}

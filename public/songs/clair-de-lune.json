@@ -1,0 +1,150 @@
+{
+  "schema": "assobio-hero/beatmap@1",
+  "meta": {
+    "id": "clair-de-lune",
+    "title": "Clair de Lune",
+    "artist": "C. Debussy",
+    "charter": "gerador-assobio",
+    "difficulty": "hard",
+    "category": "Clássicas"
+  },
+  "audio": {
+    "bpm": 76,
+    "offsetMs": 0,
+    "referenceA4": 440
+  },
+  "settings": {
+    "baseOctaveMidi": 73,
+    "allowOctaveAgnostic": true
+  },
+  "notes": [
+    {
+      "beat": 0,
+      "dur": 1,
+      "midi": 82
+    },
+    {
+      "beat": 1,
+      "dur": 1,
+      "midi": 84
+    },
+    {
+      "beat": 2,
+      "dur": 2,
+      "midi": 85,
+      "type": "sustain"
+    },
+    {
+      "beat": 4,
+      "dur": 1,
+      "midi": 84
+    },
+    {
+      "beat": 5,
+      "dur": 1,
+      "midi": 82
+    },
+    {
+      "beat": 6,
+      "dur": 2,
+      "midi": 80,
+      "type": "sustain"
+    },
+    {
+      "beat": 8,
+      "dur": 1,
+      "midi": 77
+    },
+    {
+      "beat": 9,
+      "dur": 1,
+      "midi": 73
+    },
+    {
+      "beat": 10,
+      "dur": 1,
+      "midi": 77
+    },
+    {
+      "beat": 11,
+      "dur": 1,
+      "midi": 80
+    },
+    {
+      "beat": 12,
+      "dur": 3,
+      "midi": 82,
+      "type": "sustain"
+    },
+    {
+      "beat": 15,
+      "dur": 1,
+      "midi": 80
+    },
+    {
+      "beat": 16,
+      "dur": 2,
+      "midi": 77,
+      "type": "sustain"
+    },
+    {
+      "beat": 18,
+      "dur": 2,
+      "midi": 73,
+      "type": "sustain"
+    },
+    {
+      "beat": 20,
+      "dur": 1,
+      "midi": 82
+    },
+    {
+      "beat": 21,
+      "dur": 1,
+      "midi": 84
+    },
+    {
+      "beat": 22,
+      "dur": 2,
+      "midi": 85,
+      "type": "sustain"
+    },
+    {
+      "beat": 24,
+      "dur": 1,
+      "midi": 84
+    },
+    {
+      "beat": 25,
+      "dur": 1,
+      "midi": 82
+    },
+    {
+      "beat": 26,
+      "dur": 1,
+      "midi": 80
+    },
+    {
+      "beat": 27,
+      "dur": 1,
+      "midi": 77
+    },
+    {
+      "beat": 28,
+      "dur": 1,
+      "midi": 80
+    },
+    {
+      "beat": 29,
+      "dur": 3,
+      "midi": 85,
+      "type": "sustain"
+    }
+  ],
+  "sections": [
+    {
+      "beat": 0,
+      "name": "Melodia"
+    }
+  ]
+}
